@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="theme-color" content="#151E38">
+    <link rel="shortcut icon" href="./assets/logos/evergreen-logo-white.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./dist/bundle.min.css">
+    <script src="./dist/bundle.min.js" defer></script>
+    <title>Team | NewTech Engineering</title>
+</head>
+<body>
+    <!-- ====== Loader Start ====== -->
+    <div class="loader-upper">
+        <div class="loader-wrapper">
+            <figure class="">
+                <img src="./assets/logos/evergreen-logo-white.svg" alt="New Tech Engineering's logo" class="img-fluid">
+            </figure>
+        </div>
+    </div>
+    <!-- <div class="loader-inner"></div> -->
+    <!-- ====== Loader End ====== -->
+     
+    <!-- ===== Header Start ===== -->
+    <header class="header header--transparent" id="header" role="navigation" aria-label="Main Navigation">
+        <div class="page-container">
+            <div class="header__container d-none d-xl-flex">
+                <div class="header__logo-wrapper header-logo" role="img" aria-label="Evergreen Logo">
+                    <a href="./index.html" aria-label="Go to homepage" class="header__logo">
+                        <img src="./assets/logos/evergreen-logo-green.svg" alt="Evergreen's Logo" class="img-fluid logo-green" loading="lazy">
+                        <img src="./assets/logos/evergreen-logo-white.svg" alt="Evergreen's Logo" class="img-fluid logo-white" loading="lazy">
+                    </a>
+                </div>
+                <div class="header__right">
+                    <nav class="navbar navbar--transparent" aria-label="Primary Navigation">
+                        <ul class="navbar__list list-none">
+                            <li class="navbar__item">
+                                <a href="./index.html" class="navbar__link">
+                                    <span>Home</span>
+                                </a>
+                            </li>
+                            <li class="navbar__item">
+                                <a href="./about.html" class="navbar__link">
+                                    <span class="mt-0">About</span>
+                                </a>
+                            </li>
+                            <li class="navbar__item submenu-parent" role="menu-item" aria-haspopup="true" >
+                                <a href="./services.html" class="navbar__link">
+                                    <span>Services</span>
+                                    <span class="mt-0">
+                                      <svg class="chevron-icon" xmlns="http://www.w3.org/2000/svg" width="9" height="9" viewBox="0 0 14.028 14.028">
+                                            <path id="right-up" d="M11.694,10.044,1.65,0,0,1.65,10.043,11.694H1.191v2.334H14.028V1.191H11.694Z" fill="#000"/>
+                                        </svg>
+                                    </span>
+                                </a>
+                                <div class="submenu" role="menu">
+                                    <!-- Triangle -->
+                                    <div class="triangle"></div>
+                                    <ul class="submenu__list list-none">
+                                        <li>                                       
+                                            <a href="./services/cad-drawings.html" class="submenu__link">
+                                                <span>CAD Drawings</span>
+                                            </a>
+                                        </li>
+                                        <li>                                       
+                                            <a href="./services/design-and-decor-consultations.html" class="submenu__link">
+                                                <span>Design & Decor Consultaion</span>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="./services/new-construction.html" class="submenu__link">
+                                                <span>New Construction</span>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="./services/remodels-and-additions.html" class="submenu__link">
+                                                <span>Remodels & Additions</span>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="./services/commercial.html" class="submenu__link">
+                                                <span>Commercial</span>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="navbar__item">
+                                <a href="./portfolio.html" class="navbar__link">
+                                    <span>Portfolio</span>
+                                </a>
+                            </li>
+                            <li class="navbar__item">
+                                <a href="./blog.html" class="navbar__link">
+                                    <span>Blog</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                    <div class="header__btnWrapper header-btn">
+                        <!-- <div class="menu-toggle" id="menuToggle">
+                            <div class="menu-icon ">
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </div> -->
+                        <a href="./contact.html" class="btn btn--secondary" arial-label="Call To Action Buttons">
+                            <span>Get on the calendar</span>
+                            <span class="btn-icon"></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="header__mobile d-xl-none">
+                <a href="./index.html" aria-label="Go to homepage" class="header__logo">
+                     <img src="./assets/logos/evergreen-logo-green.svg" alt="Evergreen's Logo" class="img-fluid logo-green" loading="lazy">
+                    <img src="./assets/logos/evergreen-logo-white.svg" alt="Evergreen's Logo" class="img-fluid logo-white" loading="lazy">
+                </a>
+                <div class="menu-toggle" id="menuToggle">
+                    <div class="menu-icon">
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ===== Header End ===== -->
+
+    <!-- ====== Mobile Menu Start ===== -->
+    <aside class="aside-mobile" id="aside-mobile">
+        <div class="mobile-menu">
+            <div class="mobile-menu__body">
+                <ul class="mobile-menu__list list-none" aria-label="menu" role="navigation">
+                    <li class="mobile-menu__item">
+                        <a href="./index.html" class="mobile-menu__link">
+                            <span>Home</span>
+                        </a>
+                    </li>
+                    <li class="mobile-menu__item">
+                        <a href="./about.html" class="mobile-menu__link">
+                            <span>About</span>
+                        </a>
+                    </li>
+                    <li class="mobile-menu__item" >
+                        <div class="mobileSubmenu" id="mobileSubmenu">
+                            <a href="./services.html" class="mobile-menu__link">
+                                <span>Services</span>
+                            </a>
+                            <span class="d-flex">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 7.484 12.861">
+                                    <path id="Icon_feather-chevron-down" data-name="Icon feather-chevron-down" d="M13.431,18.423a.491.491,0,0,1-.348-.144L7.644,12.841a.493.493,0,0,1,.7-.7l5.09,5.09,5.09-5.09a.493.493,0,0,1,.7.7l-5.438,5.438A.491.491,0,0,1,13.431,18.423Z" transform="translate(-11.44 19.861) rotate(-90)" fill="#ffffff" stroke="#ffffff" stroke-linecap="round" stroke-width="1"/>
+                                  </svg>                              
+                            </span>
+                        </div>
+                        <div class="mobileSubmenu__container" id="mobilesubmenu-container">
+                            <ul class="mobileSubmenu__list pt--1 list-none" aria-label="menu" role="navigation">
+                                <li>                                       
+                                    <a href="./services/cad-drawings.html" class="mobileSubmenu__link">
+                                        <span>CAD Drawings</span>
+                                        <span class="mt-0 d-flex">
+                                          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="9" height="9" viewBox="0 0 14.028 14.028">
+                                                <path id="right-up" d="M11.694,10.044,1.65,0,0,1.65,10.043,11.694H1.191v2.334H14.028V1.191H11.694Z" fill="#fff"/>
+                                            </svg>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>                                       
+                                    <a href="./services/design-and-decor-consultations.html" class="mobileSubmenu__link">
+                                        <span>Design & Decor Consultaions</span>
+                                        <span class="mt-0 d-flex">
+                                          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="9" height="9" viewBox="0 0 14.028 14.028">
+                                                <path id="right-up" d="M11.694,10.044,1.65,0,0,1.65,10.043,11.694H1.191v2.334H14.028V1.191H11.694Z" fill="#fff"/>
+                                            </svg>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>                                       
+                                    <a href="./services/new-construction.html" class="mobileSubmenu__link">
+                                        <span>New Construction</span>
+                                        <span class="mt-0 d-flex">
+                                          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="9" height="9" viewBox="0 0 14.028 14.028">
+                                                <path id="right-up" d="M11.694,10.044,1.65,0,0,1.65,10.043,11.694H1.191v2.334H14.028V1.191H11.694Z" fill="#fff"/>
+                                            </svg>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>                                       
+                                    <a href="./services/remodels-and-additions.html" class="mobileSubmenu__link">
+                                        <span>Remodels & Additions</span>
+                                        <span class="mt-0 d-flex">
+                                          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="9" height="9" viewBox="0 0 14.028 14.028">
+                                                <path id="right-up" d="M11.694,10.044,1.65,0,0,1.65,10.043,11.694H1.191v2.334H14.028V1.191H11.694Z" fill="#fff"/>
+                                            </svg>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>                                       
+                                    <a href="./services/commercial.html" class="mobileSubmenu__link">
+                                        <span>Commercial</span>
+                                        <span class="mt-0 d-flex">
+                                          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="9" height="9" viewBox="0 0 14.028 14.028">
+                                                <path id="right-up" d="M11.694,10.044,1.65,0,0,1.65,10.043,11.694H1.191v2.334H14.028V1.191H11.694Z" fill="#fff"/>
+                                            </svg>
+                                        </span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="mobile-menu__item">
+                        <a href="./team.html" class="mobile-menu__link">
+                            <span>team</span>
+                        </a>
+                    </li>
+                    <li class="mobile-menu__item">
+                        <a href="./portfolio.html" class="mobile-menu__link">
+                            <span>Portfolio</span>
+                        </a>
+                    </li>
+                    <li class="mobile-menu__item">
+                        <a href="./blog.html" class="mobile-menu__link">
+                            <span>Blog</span>
+                        </a>
+                    </li>
+                    <li class="mobile-menu__item">
+                        <a href="./contact.html" class="mobile-menu__link">
+                            <span>Contact</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="mobile-menu__footer">
+                <div class="socials socials-mobile">
+                    <ul class="socials__list list-none">
+                        <li class="socials__item">
+                            <a href="#" class="socials__link" target="_blank">
+                                <span class="d-flex">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 6.965 13.004">
+                                        <path id="Icon_awesome-facebook-f" data-name="Icon awesome-facebook-f" d="M8.118,7.315l.361-2.353H6.221V3.434A1.177,1.177,0,0,1,7.548,2.163H8.574v-2A12.519,12.519,0,0,0,6.752,0,2.873,2.873,0,0,0,3.677,3.168V4.961H1.609V7.315H3.677V13H6.221V7.315Z" transform="translate(-1.609)" fill="#fff"/>
+                                      </svg>                                                  
+                                </span>
+                            </a>
+                        </li>
+                        <li class="socials__item">
+                            <a href="#" class="socials__link" target="_blank">
+                                <span class="d-flex">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 11.563 11.563">
+                                        <path id="Icon_simple-instagram" data-name="Icon simple-instagram" d="M5.781,0C4.211,0,4.015.007,3.4.035A4.263,4.263,0,0,0,1.995.3,2.831,2.831,0,0,0,.97.97,2.821,2.821,0,0,0,.3,1.995,4.251,4.251,0,0,0,.035,3.4C.006,4.015,0,4.211,0,5.781S.007,7.548.035,8.165A4.266,4.266,0,0,0,.3,9.568,2.835,2.835,0,0,0,.97,10.592a2.827,2.827,0,0,0,1.024.667,4.268,4.268,0,0,0,1.4.269c.617.029.813.035,2.383.035s1.767-.007,2.383-.035a4.278,4.278,0,0,0,1.4-.269,2.955,2.955,0,0,0,1.691-1.691,4.266,4.266,0,0,0,.269-1.4c.029-.617.035-.813.035-2.383s-.007-1.767-.035-2.383a4.275,4.275,0,0,0-.269-1.4A2.837,2.837,0,0,0,10.592.97,2.817,2.817,0,0,0,9.568.3a4.253,4.253,0,0,0-1.4-.269C7.548.006,7.352,0,5.781,0Zm0,1.041c1.543,0,1.727.008,2.337.034a3.185,3.185,0,0,1,1.073.2,1.9,1.9,0,0,1,1.1,1.1,3.192,3.192,0,0,1,.2,1.073c.027.61.034.793.034,2.337s-.007,1.727-.036,2.337a3.253,3.253,0,0,1-.2,1.073,1.836,1.836,0,0,1-.433.666,1.8,1.8,0,0,1-.665.432,3.215,3.215,0,0,1-1.077.2c-.614.027-.794.034-2.341.034s-1.728-.007-2.341-.036a3.278,3.278,0,0,1-1.077-.2,1.79,1.79,0,0,1-.664-.433,1.755,1.755,0,0,1-.434-.665,3.281,3.281,0,0,1-.2-1.077c-.022-.607-.029-.794-.029-2.334s.008-1.728.029-2.342a3.277,3.277,0,0,1,.2-1.076,1.714,1.714,0,0,1,.434-.665,1.71,1.71,0,0,1,.664-.433,3.2,3.2,0,0,1,1.07-.2c.614-.022.795-.029,2.341-.029l.022.014Zm0,1.772A2.969,2.969,0,1,0,8.75,5.781,2.968,2.968,0,0,0,5.781,2.813Zm0,4.9A1.927,1.927,0,1,1,7.708,5.781,1.927,1.927,0,0,1,5.781,7.708ZM9.561,2.7A.694.694,0,1,1,8.868,2,.694.694,0,0,1,9.561,2.7Z" fill="#fff"/>
+                                      </svg>                                                                                                  
+                                </span>
+                            </a>
+                        </li>
+                        <li class="socials__item">
+                            <a href="#" class="socials__link" target="_blank">
+                                <span class="d-flex">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 14.782 10.393">
+                                        <path id="Icon_awesome-youtube" data-name="Icon awesome-youtube" d="M15.523,6.126a1.857,1.857,0,0,0-1.307-1.315A43.893,43.893,0,0,0,8.441,4.5a43.893,43.893,0,0,0-5.775.311A1.857,1.857,0,0,0,1.359,6.126,19.484,19.484,0,0,0,1.05,9.707a19.484,19.484,0,0,0,.309,3.581,1.83,1.83,0,0,0,1.307,1.294,43.893,43.893,0,0,0,5.775.311,43.893,43.893,0,0,0,5.775-.311,1.83,1.83,0,0,0,1.307-1.294,19.484,19.484,0,0,0,.309-3.581A19.484,19.484,0,0,0,15.523,6.126ZM6.929,11.9v-4.4l3.863,2.2-3.863,2.2Z" transform="translate(-1.05 -4.5)" fill="#fff"/>
+                                      </svg>                                                                                   
+                                </span>
+                            </a>
+                        </li>
+                        <li class="socials__item">
+                            <a href="#" class="socials__link" target="_blank">
+                                <span class="d-flex">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 10.783 10.783">
+                                        <path id="Icon_awesome-linkedin-in" data-name="Icon awesome-linkedin-in" d="M2.414,10.784H.178v-7.2H2.414ZM1.295,2.6A1.3,1.3,0,1,1,2.589,1.3,1.306,1.306,0,0,1,1.295,2.6Zm9.486,8.181H8.55v-3.5c0-.835-.017-1.906-1.162-1.906-1.162,0-1.34.907-1.34,1.846v3.565H3.814v-7.2H5.958v.982H5.99A2.349,2.349,0,0,1,8.1,3.4c2.263,0,2.678,1.49,2.678,3.425v3.955Z" transform="translate(0 -0.001)" fill="#fff"/>
+                                      </svg>                                                                                                 
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </aside>
+    <!-- ====== Mobile Menu End ===== -->
+
+     <div class="overlay"></div>
+
+    <!-- ===== Menu Start ===== -->
+    <Main class="main">
+        <!-- ======= Banner section start ======= -->
+        <section class="hero hero--home bg-cover overlay-gradient" data-bg="./assets/images/services/services-banner.webp">
+            <div class="page-container">
+                <div class="hero__contentWrapper hero__contentWrapper--home">
+                    <div class="overflow-wrapper bg-colored" style="max-width: 46rem;">
+                        <h1 class="hero-title">
+                            The People <span>Behind The Plans</span>
+                        </h1>
+                        <div class="overflow-wrapper">
+                            <p class="hero-subTitle  mt-1">
+                              Meet the experts blending innovation with integrity to bring your vision to life.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ======= Banner section end ======= -->
+
+        <!-- ====== Our-Team Section Start ====== -->
+        <section class="team mt--8 mt--md--10 mt--xl--12 mt--xxl--14">
+            <div class="page-container">            
+                <div class="row">
+                    <!-- Row 1 -->
+                    <div class="col-sm-6 col-md-4 col-lg-3 mb--4 mb--md--5 mb--lg--6 mb--xxl--7">
+                        <div class="team__card">                          
+                            <figure class="team-img">
+                                <img src="./assets/images/team/AmyGutzwiller.webp" alt="" class="img-fluid" loading="lazy">
+                            </figure>
+                            <div class="overflow-wrapper mt-4 team__body">
+                                <h5 class="fade-in">Amy Gutzwiller</h5>
+                                <!-- <p class="fade-up mt-2">
+                                    Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor .
+                                </p> -->
+                            </div>
+                            <!-- <div class="team-member mt-4" 
+                                data-image ="./assets/images/team/member-1-sm.png"
+                                data-name ="Kerry C. Cooper, PE" 
+                                data-title="President, NewTech Engineering" 
+                                data-description = "
+                                    Kerry Cooper brings over 40 years of engineering experience to his role as President of NewTech Engineering. A licensed Professional Engineer in both North Carolina and South Carolina, Kerry specializes in geotechnical, environmental, and construction materials testing. Geotechnical projects include Forensic geotechnical engineering (investigating failures or structural distress), High Rise Structures, Roadways, Slope Stability Studies, Commercial, Government, and Residential projects.
+
+                                    Environmental projects include Subtitle C Hazardous Waste Landfills, Petroleum Groundwater Remediation, Phase I Environmental Site Assessments, and Asbestos Screening Reports. Construction Materials Testing includes Landfills, Commercial Office Buildings and Shopping Centers, and Residential Subdivisions.
+
+                                    He earned his Bachelor of Science in Civil Engineering from The Citadel in 1987 and has built a career rooted in technical excellence, practical problem-solving, and a deep understanding of the Southeast’s unique engineering and environmental challenges. Under his leadership, NewTech Engineering is committed to delivering reliable, high-quality solutions that support safe and.
+                                "
+                            >
+                                <button class="btn btn--transparent">Read Bio</button>
+                            </div> -->
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-md-4 col-lg-3 mb--4 mb--md--5 mb--lg--6 mb--xxl--7">
+                        <div class="our-team__card">
+                            <figure class="team-img">
+                                <img src="./assets/images/team/KyleWalterman.webp" alt="" class="img-fluid" loading="lazy">
+                            </figure>
+                            <div class="overflow-wrapper mt-4 team__body">
+                                <h5 class="fade-in">Kyle Walterman</h5>
+                                <!-- <p class="fade-up mt-2">
+                                    Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor.
+                                </p> -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-md-4 col-lg-3 mb--4 mb--md--5 mb--lg--6 mb--xxl--7">
+                        <div class="our-team__card">
+                            <figure class="team-img">
+                                <img src="./assets/images/team/HayleyLaker.webp" alt="" class="img-fluid" loading="lazy">
+                            </figure>
+                            <div class="overflow-wrapper mt-4 team__body">
+                                <h5 class="fade-in">Hayley Laker</h5>
+                                <!-- <p class="fade-up mt-2">
+                                    Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor.
+                                </p> -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-md-4 col-lg-3 mb--4 mb--md--5 mb--lg--6 mb--xxl--7">
+                        <div class="our-team__card">
+                            <figure class="team-img">
+                                <img src="./assets/images/team/AmyGutzwiller.webp" alt="" class="img-fluid" loading="lazy">
+                            </figure>
+                            <div class="overflow-wrapper mt-4 team__body">
+                                <h5 class="fade-in">Lauren Gutzwiller</h5>
+                                <!-- <p class="fade-up mt-2">
+                                    Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor.
+                                </p> -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ==== Row-2 ==== -->
+                    <div class="col-sm-6 col-md-4 col-lg-3 mb--4 mb--md--5 mb--lg--6 mb--xxl--7">
+                        <div class="our-team__card">                          
+                            <figure class="team-img">
+                                <img src="./assets/images/team/AmyGutzwiller.webp" alt="" class="img-fluid" loading="lazy">
+                            </figure>
+                            <div class="overflow-wrapper mt-4 team__body">
+                                <h5 class="fade-in">Amy Gutzwiller</h5>
+                                <!-- <p class="fade-up mt-2">
+                                    Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor.
+                                </p> -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-md-4 col-lg-3 mb--4 mb--md--5 mb--lg--6 mb--xxl--7">
+                        <div class="our-team__card">
+                            <figure class="team-img">
+                                <img src="./assets/images/team/KyleWalterman.webp" alt="" class="img-fluid" loading="lazy">
+                            </figure>
+                            <div class="overflow-wrapper mt-4 team__body">
+                                <h5 class="fade-in">Kyle Walterman</h5>
+                                <!-- <p class="fade-up mt-2">
+                                    Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor.
+                                </p> -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-md-4 col-lg-3 mb--4 mb--md--5 mb--lg--6 mb--xxl--7">
+                        <div class="our-team__card">
+                            <figure class="team-img">
+                                <img src="./assets/images/team/HayleyLaker.webp" alt="" class="img-fluid" loading="lazy">
+                            </figure>
+                            <div class="overflow-wrapper mt-4 team__body">
+                                <h5 class="fade-in">Hayley Laker</h5>
+                                <!-- <p class="fade-up mt-2">
+                                    Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor.
+                                </p> -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-md-4 col-lg-3 mb--4 mb--md--5 mb--lg--6 mb--xxl--7">
+                        <div class="our-team__card">
+                            <figure class="team-img">
+                                <img src="./assets/images/team/AmyGutzwiller.webp" alt="" class="img-fluid" loading="lazy">
+                            </figure>
+                            <div class="overflow-wrapper mt-4 team__body">
+                                <h5 class="fade-in">Lauren Gutzwiller</h5>
+                                <!-- <p class="fade-up mt-2">
+                                    Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor.
+                                </p> -->
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- ====== Our-Team Section End ====== -->
+
+
+        <div class="modal-overlay" id="memberModal">
+            <div class="modal-content">
+                <button class="modal-close" id="closeModalBtn">&times;</button>
+                <div class="modal-header">
+                    <figure class="modal-figure">
+                        <img src="" alt="" class="img-fluid modal-img" loading="lazy">
+                    </figure>
+                    <div class="member-info">
+                        <h5 id="modalName"></h5>
+                        <p id="modalTitle"></p>
+                    </div>
+                </div>
+                <div class="modal-scroll" id="modalDescription"></div>
+            </div>
+        </div>
+
+        <!-- ===== CTA Section Start ===== -->
+        <section class="cta mt--8 mt--md--10 mt--xl--12 mt--xxl--14">
+            <div class="cta-container bg--primary py--4 py--md--6 pt--lg--8 pt--xl--10 pt--xxl--12 pt--xxxl--14">
+                <div class="page-container">
+                    <div class="section-wrapper" data-width="58" data-align="center">
+                        <h2 class="clr-white fade-in">
+                            <span>Ready to Build</span> Your Home or Commercial Space?
+                        </h2>
+                        <div class="overflow-wrapper">
+                            <p class="clr-white mx-auto fade-up sec-p mt-1">
+                                From custom homes to small business projects, we simplify the design and construction process to deliver a seamless experience every time.
+                            </p>
+                        </div>
+                        <div class="btn--wrapper mt--3">
+                            <div class="fade-up mx-auto">
+                                <a href="./contact.html" class="btn btn--secondary">
+                                    <span>Get A Free Quote</span>
+                                    <span class="btn-icon"></span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ===== CTA Section End ===== -->
+    </Main>
+    <!-- ===== Menu End ===== -->
+
+    <!-- ===== Footer Start ===== -->
+    <footer class="footer bg-colored bg--primary">
+        <div class="footer__top py--3 py--sm--4 pt--md--5 pt--lg--6 pt--xl--8">
+            <div class="page-container">
+                <div class="row">
+                    <div class="col-lg-3 order-2 order-lg-0 mt--3 mt--lg--0">
+                        <div class="footer-column d-md-none d-lg-block">
+                            <p class="footer__title mb--1">Enquire</p>
+                            <ul class="footer__list">
+                                <li class="fade-up"><a href="tel:812.717.0321" class="footer__link" target="_blank"> 812.717.0321</a></li>
+                                <li class="fade-up"><a href="mailto:agutzwiller@evergreendeco.com" class="footer__link" target="_blank">agutzwiller@evergreendeco.com</a></li> 
+                                <li class="fade-up">
+                                    <a href="#" class="" target="_blank">
+                                        <address class="footer__link" style="white-space:nowrap;">
+                                            410 North Main Street, 47006
+                                        </address>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-9 col-xxl-8 offset-xxl-1">
+                        <div class="footer__row">
+                            <div class="footer-column">
+                                <p class="footer__title mb--1">Company</p>
+                                <ul class="footer__list">
+                                    <li class="fade-up"><a href="./about.html" class="footer__link">About</a></li>
+                                    <li class="fade-up"><a href="./team.html" class="footer__link">Team</a></li>
+                                    <li class="fade-up"><a href="./blog.html" class="footer__link">Blog</a></li>
+                                    <li class="fade-up"><a href="./contact.html" class="footer__link">Contact</a></li>
+                                </ul>
+                            </div>
+                            <div class="footer-column">
+                                <p class="footer__title mb--1">Services</p>
+                                <ul class="footer__list">
+                                    <li class="fade-up"><a href="./services/CAD-drawings.html" class="footer__link">CAD Drawings</a></li>
+                                    <li class="fade-up"><a href="./services/design-and-decor-consultations.html" class="footer__link">Design & Decor Consultations</a></li>
+                                    <li class="fade-up"><a href="./services/new-construction.html" class="footer__link">New Construction</a></li>
+                                    <li class="fade-up"><a href="./services/remodels-and-additions.html" class="footer__link">Remodels & Additions</a></li>
+                                    <li class="fade-up"><a href="./services/commercial.html" class="footer__link">Commercial</a></li>
+                                </ul>
+                            </div>
+                            <div class="footer-column">
+                                <p class="footer__title mb--1">Legal</p>
+                                <ul class="footer__list">
+                                    <li class="fade-up"><a href="./privacy-policy.html" class="footer__link">Privacy Policy</a></li>
+                                    <li class="fade-up"><a href="./terms-and-conditions.html" class="footer__link">Terms And Conditions</a></li>
+                                    <li class="fade-up"><a href="./sitemap.html" class="footer__link">Sitemap</a></li>
+                                </ul>
+                            </div>
+                            <div class="footer-column">
+                                <p class="footer__title mb--1">Follow Us</p>
+                                 <ul class="social__list list-none">
+                                     <li class="fade-up"><a href="#" class="social__link" target="_blank">Instagram</a></li>
+                                     <li class="fade-up"><a href="#" class="social__link" target="_blank">Pinterest</a></li>
+                                     <li class="fade-up"><a href="#" class="social__link" target="_blank">Facebook</a></li>
+                                    <li class="fade-up"><a href="#" class="social__link" target="_blank">Linkedin</a></li>
+                                </ul>
+                            </div>
+                            <div class="footer-column d-none d-md-block d-lg-none">
+                               <p class="footer__title mb--1">Enquire</p>
+                                <ul class="footer__list">
+                                    <li class="fade-up"><a href="tel:812.717.0321" class="footer__link" target="_blank"> 812.717.0321</a></li>
+                                    <li class="fade-up"><a href="mailto:agutzwiller@evergreendeco.com" class="footer__link" target="_blank">agutzwiller@evergreendeco.com</a></li> 
+                                    <li class="fade-up">
+                                        <a href="#" class="" target="_blank">
+                                            <address class="footer__link" style="white-space:nowrap;">
+                                                410 North Main Street, 47006
+                                            </address>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider divider--white"></div>
+        
+        <div class="footer__bottom">
+            <div class="page-container">
+                <div class="row align-items-center">
+                    <div class="col-sm-6 order-2 order-sm-0 mt-4 mt--sm--0">
+                        <figure class="fade-in d-flex">
+                            <img src="./assets/logos/evergreen-footer.svg" alt="Evergreen Logo" class="img-fluid" loading="lazy">
+                        </figure>
+                    </div>
+                    <div class="col-sm-6 col-xxl-5 offset-xxl-1">
+                        <p class="form__title form__title--footer mb--1">Sign up for the latest news and updates</p>
+                        <form action="" class="form--footer">
+                            <div class="form__group-wrapper">
+                                <div class="form__group">
+                                    <input type="email" name="email" id="email" class="form__control form__control--footer">
+                                    <label for="email" class="form__label form__label--footer">Enter Your Email Address</label>
+                                </div>
+                                <button class="form-submit-btn">
+                                    <span class="d-flex">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="41" height="41" viewBox="0 0 41 41">
+                                            <g id="Group_34" data-name="Group 34" transform="translate(5750 -9987)">
+                                                <g id="Path_51" data-name="Path 51" transform="translate(-5750 9987)" fill="#183630">
+                                                <path d="M 20.5 40.5 C 17.79980087280273 40.5 15.18062973022461 39.97127151489258 12.71525001525879 38.92850875854492 C 10.33372020721436 37.92121124267578 8.194789886474609 36.47906112670898 6.357860088348389 34.64213943481445 C 4.520939826965332 32.80521011352539 3.078789949417114 30.66628074645996 2.071490049362183 28.28474998474121 C 1.028730034828186 25.81937026977539 0.5 23.20019912719727 0.5 20.5 C 0.5 17.79980087280273 1.028730034828186 15.18062973022461 2.071490049362183 12.71525001525879 C 3.078789949417114 10.33372020721436 4.520939826965332 8.194789886474609 6.357860088348389 6.357860088348389 C 8.194789886474609 4.520939826965332 10.33372020721436 3.078789949417114 12.71525001525879 2.071490049362183 C 15.18062973022461 1.028730034828186 17.79980087280273 0.5 20.5 0.5 C 23.20019912719727 0.5 25.81937026977539 1.028730034828186 28.28474998474121 2.071490049362183 C 30.66628074645996 3.078789949417114 32.80521011352539 4.520939826965332 34.64213943481445 6.357860088348389 C 36.47906112670898 8.194789886474609 37.92121124267578 10.33372020721436 38.92850875854492 12.71525001525879 C 39.97127151489258 15.18062973022461 40.5 17.79980087280273 40.5 20.5 C 40.5 23.20019912719727 39.97127151489258 25.81937026977539 38.92850875854492 28.28474998474121 C 37.92121124267578 30.66628074645996 36.47906112670898 32.80521011352539 34.64213943481445 34.64213943481445 C 32.80521011352539 36.47906112670898 30.66628074645996 37.92121124267578 28.28474998474121 38.92850875854492 C 25.81937026977539 39.97127151489258 23.20019912719727 40.5 20.5 40.5 Z" stroke="none"/>
+                                                <path d="M 20.5 1 C 17.86708068847656 1 15.31344032287598 1.51544189453125 12.91003036499023 2.532001495361328 C 10.58810043334961 3.514091491699219 8.502590179443359 4.920249938964844 6.711418151855469 6.711418151855469 C 4.920249938964844 8.502590179443359 3.514091491699219 10.58810043334961 2.532001495361328 12.91003036499023 C 1.51544189453125 15.31344032287598 1 17.86708068847656 1 20.5 C 1 23.13291931152344 1.51544189453125 25.68655967712402 2.532001495361328 28.08996963500977 C 3.514091491699219 30.41189956665039 4.920249938964844 32.49740982055664 6.711418151855469 34.28858184814453 C 8.502590179443359 36.07975006103516 10.58810043334961 37.48590850830078 12.91003036499023 38.46799850463867 C 15.31344032287598 39.48455810546875 17.86708068847656 40 20.5 40 C 23.13291931152344 40 25.68655967712402 39.48455810546875 28.08996963500977 38.46799850463867 C 30.41189956665039 37.48590850830078 32.49740982055664 36.07975006103516 34.28858184814453 34.28858184814453 C 36.07975006103516 32.49740982055664 37.48590850830078 30.41189956665039 38.46799850463867 28.08996963500977 C 39.48455810546875 25.68655967712402 40 23.13291931152344 40 20.5 C 40 17.86708068847656 39.48455810546875 15.31344032287598 38.46799850463867 12.91003036499023 C 37.48590850830078 10.58810043334961 36.07975006103516 8.502590179443359 34.28858184814453 6.711418151855469 C 32.49740982055664 4.920249938964844 30.41189956665039 3.514091491699219 28.08996963500977 2.532001495361328 C 25.68655967712402 1.51544189453125 23.13291931152344 1 20.5 1 M 20.5 0 C 31.82184028625488 0 41 9.178159713745117 41 20.5 C 41 31.82184028625488 31.82184028625488 41 20.5 41 C 9.178159713745117 41 0 31.82184028625488 0 20.5 C 0 9.178159713745117 9.178159713745117 0 20.5 0 Z" stroke="none" fill="#fff"/>
+                                                </g>
+                                                <path id="right-arrow_4_" data-name="right-arrow (4)" d="M20.25,11a4.845,4.845,0,0,1-4.66-4.66v-1h-2v1a6.648,6.648,0,0,0,2,4.66H3.25v2H15.589a6.648,6.648,0,0,0-2,4.66v1h2v-1A4.845,4.845,0,0,1,20.25,13h1V11Z" transform="translate(-5741.75 9995.5)" fill="#fff" fill-rule="evenodd"/>
+                                            </g>
+                                        </svg>
+                                    </span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- ===== Footer End ===== -->
+</body>
+</html>

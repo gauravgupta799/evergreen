@@ -1,0 +1,304 @@
+@use "../abstract/breakpoints" as *;
+@use "../abstract/colors" as *;
+@use "../abstract/fonts" as *;
+@use "../abstract/functions" as *;
+@use "../abstract/mixins" as *;
+
+.main{
+    overflow: hidden;
+}
+
+.section-wrapper{
+    max-width:48rem;
+    margin-inline:auto;
+}
+
+.sec-p{
+    max-width: 32rem;
+}
+
+.sec-h-left{
+    max-width: 44rem;
+}
+
+.sec-left-header{
+    max-width: 34rem;
+}
+
+.sec-right-header{
+    max-width: 50rem;
+}
+
+.center-header-wrapper{
+    max-width: 36rem;
+    margin-inline:auto;
+}
+
+.card-link{
+    display: inline-flex;
+    align-items: center;
+    gap:rem(12);
+    letter-spacing: 0;
+    @include transition(all, 0.35s, cubic-bezier(0.625, 0.05, 0, 1));
+    svg{
+        @include transition(transform, 0.35s, cubic-bezier(0.625, 0.05, 0, 1)); 
+    }
+    &:hover{
+        color:$clr-secondary;
+        letter-spacing: 0.2px;
+        svg{
+            transform: rotate(-44deg);          
+        }
+    }
+}
+
+.overlay{
+    position:fixed;
+    inset:0;
+    left: -100%;
+    width: 100vw;
+    height: 100vh;
+    background:rgba(0,0,0,0.75);
+    backdrop-filter:blur(4px);
+    z-index: 8;
+    &.show{
+        left: 0;
+    }
+}
+
+.link{
+    font-size: rem(14);
+    line-height: 1.43;
+    text-decoration: underline;
+    color:$clr-secondary;
+    @include transition(color, 0.35s, cubic-bezier(0.625, 0.05, 0, 1));
+    &:hover{
+        color:$clr-primary;
+    }
+}
+
+.link-hover{
+    letter-spacing: 0px;
+     @include transition(color, 0.35s, cubic-bezier(0.625, 0.05, 0, 1));
+    &:hover{
+        color:$clr-secondary;
+    }
+}
+
+// .icon-box-wrapper{
+//     display: flex;
+//     gap:rem(20);
+//     @include breakpoint-xl{
+//         gap:rem(24)
+//     }
+//     @include breakpoint-xxl{
+//         gap:rem(28)
+//     }
+
+//     .icon-box{
+//         // flex-shrink: 0;
+//         @include breakpoint-xxl{
+//             flex-shrink: 0;
+//         }
+//     }
+// }
+
+.btn-wrapper{
+    display: flex;
+    align-items: center;
+    gap:rem(14);
+    @include breakpoint-sm{
+        gap:rem(16);
+    }
+}
+
+.tab{
+    &__container{
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap:rem(20);
+        @include breakpoint-sm{
+            gap:rem(22);
+        }
+        @include breakpoint-md{
+            gap:rem(24);
+        }
+    }
+}
+
+.blog-figure{
+    position: relative;
+    display: inline-flex;
+    span{
+        position: absolute;
+        right: 0;
+    }
+
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    row-gap:rem(64);
+    @include breakpoint-md{
+        grid-template-columns: repeat(2, 1fr); 
+        grid-gap:rem(32);
+        row-gap:rem(64);
+    }
+    @include breakpoint-lg{
+        grid-template-columns: repeat(3, 1fr); 
+    }
+    @include breakpoint-xl{
+        grid-template-columns: repeat(4, 1fr); 
+    }
+
+    &--testimonial{
+        grid-template-columns: repeat(1, 1fr);
+        row-gap:rem(32);
+        @include breakpoint-md{
+            grid-template-columns: repeat(2, 1fr); 
+            row-gap:rem(48);
+        }
+        @include breakpoint-lg{
+            grid-template-columns: repeat(3, 1fr); 
+            column-gap: rem(16);
+        }
+        @include breakpoint-xl{
+            column-gap: rem(24);
+        }
+        @include breakpoint-xxl{
+            column-gap: rem(32);
+        }
+        @include breakpoint-xxxl{
+            column-gap: rem(40);
+        }
+    }
+
+    &--portfolio{
+        grid-template-columns: repeat(1, 1fr);
+        @include breakpoint-md{
+            grid-template-columns: repeat(2, 1fr); 
+            row-gap:rem(64);
+            column-gap: rem(32);
+        }
+    }
+}
+
+.filter-projects{
+    display: none;
+}
+
+.filter-projects.show{
+    display: block;
+}
+
+
+.marquee{
+    position: relative;
+    overflow: hidden;
+    white-space: nowrap;
+    padding-block:em(18);
+    background-color: $clr-secondary;
+    transform: matrix(1, -0.05, 0.05, 1, 0, 0);
+    &__container{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap:5rem;
+        animation: scroll-left 20s linear infinite;
+        will-change: transform;
+        backface-visibility: hidden;
+        @include breakpoint-sm{
+            gap:6rem;
+        }
+        @include breakpoint-md{
+            gap:7rem;
+        }
+        @include breakpoint-lg{
+            gap:8rem;
+        }
+        @include breakpoint-xl{
+            gap:9rem;
+        }
+        @include breakpoint-xxl{
+            gap:10rem;
+        }
+        &--2{
+            gap:3rem;
+            transform:none;
+            @include breakpoint-sm{
+                gap:4rem;
+            }
+            @include breakpoint-md{
+                gap:5rem;
+            }
+        }
+    }
+    &__wrapper{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap:2rem;
+        @include breakpoint-sm{
+            gap:3rem; 
+        }
+        @include breakpoint-lg{
+            gap:4rem; 
+        }
+        @include breakpoint-xxl{
+            gap:5rem; 
+        }
+        figure{
+            flex-shrink: 0;
+        }
+    }
+    &__text{
+        color:$clr-white;
+        font-size: rem(22);
+        line-height: 2;
+        font-family: $ff-secondary;
+        white-space: nowrap;
+        @include breakpoint-lg{
+            font-size: rem(24);
+        }
+    }
+
+    &--2{
+        background: transparent;
+        transform:none;
+        .marquee__text{
+            color:$clr-black;
+            font-size: clamp(rem(60), 4vw + 1rem, rem(160));
+            line-height: 1.5;
+            font-family: $ff-primary;
+            white-space: nowrap;
+            display: flex;
+            align-items: center;
+            gap:5rem;
+           
+            span{
+                margin-top: 0;
+                position: relative;
+                &::before{
+                    content:"";
+                    position: absolute;
+                    left: 0;
+                    top: 50%;
+                    margin-left:-40px;
+                    @include dimensions(rem(14), rem(14));
+                    @include radius(50%);
+                    background: $clr-primary;
+                }
+            }
+        }
+        .marquee__wrapper{
+            gap:7rem;
+        }
+    }
+}
+
+@keyframes scroll-left {
+    0%   { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-50%, 0, 0); }
+}

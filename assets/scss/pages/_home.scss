@@ -1,0 +1,538 @@
+@use "../abstract/breakpoints" as *;
+@use "../abstract/colors" as *;
+@use "../abstract/fonts" as *;
+@use "../abstract/functions" as *;
+@use "../abstract/mixins" as *;
+
+$height: calc(100vh - 84px);
+
+.hero{
+    position: relative;
+    &--home{
+        min-height:100vh;
+    }
+
+    &__contentWrapper{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        // min-height: $height;
+        &--home{
+            // min-height: calc(100vh - 144px);
+            position: absolute;
+            bottom: 80px;
+        }
+    }
+
+    &__socials{
+        position: absolute;
+        bottom: 32px;
+        right: 32px;
+        @include breakpoint-md{
+            bottom:36px;
+        }
+        @include breakpoint-lg{
+            bottom:44px;
+        }
+        @include breakpoint-xl{
+            bottom:52px;
+        }
+        @include breakpoint-xxl{
+            bottom:60px;
+        }
+        @include breakpoint-xxxl{
+            bottom:68px;
+        }
+    }
+
+    &__about-container{
+        max-width: rem(1440);
+        margin-inline: auto;
+    }
+    &__content{
+        max-width: 60ch;
+    }
+}
+
+.design-build-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  @include breakpoint-xxl{
+    gap:2rem;
+  }
+
+  h2{
+    font-family: $ff-tertiary;
+    font-size: rem(40);
+    line-height: 1.2;
+    @include breakpoint-xxs{
+        font-size: rem(44);
+    }
+    @include breakpoint-xs{
+        font-size: rem(48);
+    }
+    @include breakpoint-sm{
+        font-size: rem(60);
+    }
+    @include breakpoint-md{
+        font-size: rem(72);
+    }
+    @include breakpoint-lg{
+        font-size: rem(84);
+    }
+    @include breakpoint-xl{
+        font-size: rem(96);
+    }
+    @include breakpoint-xxl{
+        font-size: rem(108);
+    }
+    @include breakpoint-xxxl{
+        font-size: rem(120);
+    }
+  }
+}
+
+.tags {
+    display: none;
+    gap: 0.5rem;
+    justify-content: center;
+    padding: em(14) em(40);
+    border: 1px solid $clr-gray;
+    @include radius(30px);
+    background: $clr-white;
+    span {
+        font-size: rem(12);
+        line-height: 1.2; 
+        margin: 0;
+        padding-inline:em(8);  
+        @include breakpoint-md{
+            font-size: rem(14);
+        }
+        @include breakpoint-xxl{
+            font-size: rem(16);
+            padding-inline:em(10);  
+        }
+        &:not(:last-child){
+            border-right:1px solid black;
+        }   
+    }
+
+    @include breakpoint-md{
+        padding: em(8);
+    }
+    @include breakpoint-lg{
+        display: flex;
+        padding: em(8);
+    }
+    @include breakpoint-xl{
+        padding: em(12);
+    }
+    @include breakpoint-xxl{
+        padding: em(12) em(16);
+    }
+    @include breakpoint-xxxl{
+        padding: em(12) em(20);
+    }
+}
+
+.arrow-wrapper > img{
+    height: 28px;
+    @include breakpoint-sm{
+        height: 32px;
+    }
+    @include breakpoint-lg{
+        height: auto;
+    }
+}
+
+.card-img{
+    position: relative;
+}
+
+.card-badge{
+    background-color: $clr-primary;
+    color:$clr-white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding:em(10) em(16);
+    font-size: rem(10);
+    @include radius(30px);
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin-top: 16px;
+    margin-right: 16px;
+    span{
+        line-height: 1;
+    }
+    @include breakpoint-sm{
+        padding:em(10) em(20);
+        font-size:em(12);
+        margin-top: 18px;
+        margin-right: 18px;
+    } 
+    @include breakpoint-md{
+        padding:em(10) em(22);
+        margin-top: 20px;
+        margin-right: 20px;
+    }
+    @include breakpoint-lg{
+        padding:em(10) em(24);
+        margin-top: 22px;
+        margin-right: 22px;
+        font-size:em(14);
+    }
+    @include breakpoint-xxxl{
+        margin-right: 80px;
+    }
+}
+
+.stats{
+    display: grid;
+    place-items: center;
+    &__wrapper{
+        text-align: center;
+        &:not(:last-child){
+            border-bottom:1px solid rgba(255,255,255, 0.65);
+        }
+    }
+    &__number{
+        position: relative;
+        font-size: clamp(36px, 4vw + 1rem, 60px);
+        color:$clr-white;
+        line-height: 1.15;
+        &::after{
+            content:attr(data-suffix);
+        }
+    }
+}
+
+.swiper-navigation-btns{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap:10px;
+    button{
+        border:1px solid $clr-black;
+        width: 45px;
+        height: 45px;
+        @include radius(6px);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        @include transition(all, 0.3s, ease);
+        &:hover{
+            cursor: pointer;
+            border-color: $clr-secondary; 
+            background-color: $clr-secondary;
+            svg path{
+                fill:$clr-white;
+                stroke:$clr-white;
+            }
+        }
+    }
+}
+
+.swiper-button-lock{
+    display: flex !important;
+}
+
+.testimonial{
+    &__container{
+        max-width: 92rem;
+        margin-inline:auto;
+    }
+    &__card{
+        position: relative;
+        padding:em(32) em(20);
+        background-color:$clr-white;
+        border: 1px solid #E2E2E2;
+        box-shadow: 0px 3px 0px #00000029;
+        @include transition(all, 0.3s, ease);
+        @include breakpoint-sm{
+            padding:em(36) em(24);
+        }
+        @include breakpoint-lg{
+            padding:em(40) em(28);
+        }
+        @include breakpoint-xl{
+            padding:em(44) em(32);
+        }
+        @include breakpoint-xxl{
+            padding:em(48) em(32);
+        }
+        &.active,
+        &:hover{
+            background-color: $clr-tertiary;
+        }
+    }
+    &__card-footer{
+        display: flex;
+        align-items: center;
+        gap:rem(20);
+    }
+    &__img{
+        background-color: $clr-primary;
+        color:$clr-white;
+        font-family: $ff-secondary;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: rem(20);
+        @include radius(50%);
+        @include dimensions(rem(48) , rem(48));
+        @include breakpoint-md{
+            font-size: rem(22);
+            @include dimensions(rem(56) , rem(56));
+        }
+        @include breakpoint-lg{
+            font-size: rem(24);
+            @include dimensions(rem(64) , rem(64));
+        }
+        @include breakpoint-xl{
+             font-size: rem(26);
+            @include dimensions(rem(72) , rem(72));
+        }
+        @include breakpoint-xxl{
+             font-size: rem(28);
+        }
+    }
+}
+
+.blogs{
+    &__body{
+        max-width: 30rem;
+    }
+
+    h5, h6{
+        a{
+            color:$clr-primary;
+            @include transition(color, 0.35s, ease);
+            &:hover{
+                color:$clr-secondary;
+            }
+        }
+    }
+}
+
+.team__body,
+.blogs-body{
+    max-width: 23rem;
+}
+
+.cta{
+    &__container{
+        margin-inline:0;
+        @include breakpoint-md{
+            margin-inline:auto;
+        }
+    }
+    &__inner{
+        position: relative;
+        min-height: rem(420);
+        @include breakpoint-sm{
+           min-height: rem(480);  
+        }
+        @include breakpoint-md{
+           min-height: rem(540);  
+        }
+        @include breakpoint-lg{
+           min-height: rem(600);  
+        }
+        @include breakpoint-xl{
+           min-height: rem(660);  
+        }
+    }
+    &__content-wrapper{
+        position: absolute;
+        bottom: rem(64);
+        left:rem(12);
+        @include breakpoint-sm{
+            bottom: rem(72);
+            left:rem(32);
+        }
+        @include breakpoint-md{
+            bottom: rem(80);
+            left:rem(48);
+        }
+        @include breakpoint-lg{
+            bottom: rem(96);
+            left:rem(64);
+        }
+        @include breakpoint-xl{
+            bottom: rem(112);
+            left:rem(80);
+        }
+        @include breakpoint-xxl{
+            bottom: rem(144);
+            left:rem(96);
+        }
+        @include breakpoint-xxxl{
+            left:rem(112);
+        }
+    }
+}
+
+.timeline-section{
+    &__container{
+        position: relative;
+    }
+
+    .images-row{
+        display: none;
+        @include breakpoint-xl{
+            display: block;
+            position: absolute;
+            left: 0;
+            top: -26%;
+            margin-left: 10%;
+        }
+        @include breakpoint-xxl{
+            margin-left: 14%;
+        }
+    }
+}
+
+.timeline {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+    flex-direction: column;
+    align-items: center;
+    padding-inline:16px;
+   
+    @include breakpoint-sm{
+        max-width: 96%;
+        margin-left: auto; 
+        align-items: flex-start;  
+    }
+    @include breakpoint-md{
+        flex-direction: row;
+        max-width: 94%;
+    }
+    @include breakpoint-lg{
+        max-width: 90%;
+    }
+}
+
+.timeline-line{
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 1px;
+    top: 154px;
+    background: #ccc;
+    display: none;
+    @include breakpoint-lg{
+        display: block;
+    }
+}
+
+.timeline-item {
+    max-width: rem(576);
+    position: relative;
+    margin-bottom: rem(48);
+    @include breakpoint-sm{
+        margin-bottom: rem(48);
+    }
+    @include breakpoint-lg{
+        margin-bottom: 0;
+    }
+    &__upper{
+        @include breakpoint-lg{
+            padding-bottom: em(32);
+        }
+    }
+
+    .title {
+        font-size: rem(24);
+        line-height: 1.8;
+        margin-top: 8px;
+        @include breakpoint-lg{
+            font-size: rem(28);
+        }
+    }
+    .dot {
+        display: block;
+        @include dimensions(rem(16), rem(16));
+        background: $clr-white;
+        @include radius(50%);
+        position: relative;
+        z-index: 2;
+        margin-top: 8px;
+        display: none;
+        @include breakpoint-lg{
+            display: block;
+            margin-top: 10px;
+        }
+        @include breakpoint-xxl{
+            margin-top: 4px;
+        }
+    }
+
+    .details {
+        margin: auto;
+        padding-right:em(32);
+        // max-width: 30rem;
+        @include breakpoint-lg{
+            margin-top:32px;
+            padding-right: rem(48);
+        }
+        @include breakpoint-xl{
+            padding-right: rem(64);
+        }
+        @include breakpoint-xxl{
+            padding-right: rem(80);
+        }
+        @include breakpoint-xxxl{
+            padding-right: rem(96);
+        }
+    }
+}
+
+.portfolio{
+    &__subtitle{
+        position: relative;
+        display:flex;
+        align-items: center;
+        gap:rem(18);
+        span{
+            margin-top: 0;
+        }
+        .circle{
+            width: 12px;
+            height: 12px;
+            @include radius(50%);
+            background: $clr-primary;
+        }
+    }
+}
+
+
+/* Image Container */
+.services-img-container {
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    overflow: hidden;
+}
+
+.services-img-container img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    @include transition(opacity, 0.5, ease-in-out);
+}
+
+.services-img-container img.active {
+    opacity: 1;
+    z-index: 1;
+}

@@ -1,0 +1,96 @@
+@use "../abstract/breakpoints" as *;
+@use "../abstract/colors" as *;
+@use "../abstract/fonts" as *;
+@use "../abstract/functions" as *;
+@use "../abstract/mixins" as *;
+
+.about-us{
+  &__body{
+    max-width: 28rem;
+  }
+}
+
+
+.our-mission{
+    &__card{
+        max-width: 22rem;
+    }
+}
+
+// .timeline-container{
+//   @include breakpoint-xxl{
+//     max-width: 85rem;
+//     margin-inline:auto;
+//   }
+//   @include breakpoint-xxxl{
+//     max-width: 80rem;
+//     margin-inline:auto;
+//   }
+// }
+
+// .timeline-item {
+//     display: flex;
+//     justify-content: space-between;
+//     margin-bottom: 80px;
+//     opacity: 0; 
+//     transform: translateY(50px);
+// }
+
+// .timeline-year{
+//     font-size: rem(14);
+//     line-height: 1.15;
+//     margin-bottom: rem(10);
+// }
+
+// .timeline-content {
+//     max-width: 500px;
+//     position: relative;
+//     @include breakpoint-md{
+//       &::before {
+//           content: "";
+//           position: absolute;
+//           top: 0;
+//           left: -52px;
+//           width: 26px;
+//           height: 26px;
+//           border-radius: 50%;
+//           border: 2px solid #000;
+//       }
+//       &::after {
+//           content: "";
+//           position: absolute;
+//           top: 24px;
+//           left: -40px;
+//           width: 1px;
+//           height: calc(100% - 20px);
+//           background-color: #000;
+//       }
+//     }
+// }
+
+
+// /* Responsive */
+// @media(max-width: 768px) {
+//   .timeline-item {
+//     flex-direction: column;
+//     text-align: center;
+//   }
+
+//   .timeline-content {
+//     margin: rem(28) 0 0 0;
+//     padding-inline:em(24);
+//   }
+
+//   .timeline-content::before {
+//     left: 0;
+//     margin: auto;
+//     right: 0;
+//   }
+
+//   .timeline-content::after {
+//     left: 50%;
+//     transform: translateX(-50%);
+//   }
+// }
+
+

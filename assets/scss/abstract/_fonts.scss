@@ -1,0 +1,46 @@
+// ============= Cabinet-Grotesk Regular ===========
+@font-face{
+    font-family:"CabinetGrotesk-Regular";
+    src:url("../assets/fonts/cabinet-grotesk/CabinetGrotesk-Regular.woff2") format("woff2"),
+        url("../assets/fonts/cabinet-grotesk/CabinetGrotesk-Regular.woff") format("woff"),
+        url("../assets/fonts/cabinet-grotesk/CabinetGrotesk-Regular.ttf") format("truetype"),
+        url("../assets/fonts/cabinet-grotesk/CabinetGrotesk-Regular.eot?#iefix") format("embedded-opentype"),
+        url("../assets/fonts/cabinet-grotesk/CabinetGrotesk-Regular.svg#CabinetGrotesk-Regular") format("svg");
+    font-weight: 400;
+    font-style: normal;  
+    font-display: swap; 
+}
+
+
+// ============= Cabinet-Grotesk Medium ===========
+@font-face{
+    font-family:"CabinetGrotesk-Medium";
+    src:url("../assets/fonts/cabinet-grotesk/CabinetGrotesk-Medium.woff2") format("woff2"),
+        url("../assets/fonts/cabinet-grotesk/CabinetGrotesk-Medium.woff") format("woff"),
+        url("../assets/fonts/cabinet-grotesk/CabinetGrotesk-Medium.eot?#iefix") format("embedded-opentype"),
+        url("../assets/fonts/cabinet-grotesk/CabinetGrotesk-Medium.ttf") format("truetype"),
+        url("../assets/fonts/cabinet-grotesk/CabinetGrotesk-Medium.svg#CabinetGrotesk-Medium") format("svg");
+    font-weight: 500;
+    font-style: normal;  
+    font-display: swap;
+}
+
+
+// ============= Constantia Italic ===========
+@font-face{
+    font-family:"Constantia-Italic";
+    src:url("../assets/fonts/constantia-italic/constantia-italic.woff2") format("woff2"),
+        url("../assets/fonts/constantia-italic/constantia-italic.woff") format("woff"),
+        url("../assets/fonts/constantia-italic/constantia-italic.eot?#iefix") format("embedded-opentype"),
+        url("../assets/fonts/constantia-italic/constantia-italic.ttf") format("truetype"),
+        url("../assets/fonts/constantia-italic/constantia-italic.svg#Constantia-Italic") format("svg");
+    font-weight:400;
+    font-style: normal;  
+    font-display: swap;
+}
+
+
+
+$ff-primary:"CabinetGrotesk-Regular", sans-serif;
+$ff-secondary:"CabinetGrotesk-Medium", sans-serif;
+$ff-tertiary:"Constantia-Italic", sans-serif;

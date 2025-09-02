@@ -1,0 +1,202 @@
+@use "../abstract/breakpoints" as *;
+@use "../abstract/colors" as *;
+@use "../abstract/fonts" as *;
+@use "../abstract/functions" as *;
+@use "../abstract/mixins" as *;
+
+.btn{
+    position: relative;
+    outline:none;
+    border:none;
+    background-color: transparent;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: capitalize;
+    gap:rem(12);
+    padding:em(14) em(32);
+    font-size: rem(16);
+    font-family: $ff-primary;
+    color:$clr-white;
+    @include radius(30px);
+    min-width: rem(96);
+    @include transition(all, 0.3s, ease);
+
+    span + span{
+        margin-top: 0;
+    }
+
+    .btn-icon{
+        @include dimensions(rem(10), rem(10));
+        @include radius(50%);
+        background-color: $clr-white;
+    }
+
+    &--tab{
+        font-size: rem(14);
+        line-height: 1;
+        font-family: $ff-secondary;
+        border:1px solid $clr-black;
+        color:$clr-black;
+        text-transform: capitalize;
+        @include breakpoint-lg{
+            font-size: rem(16);
+        }
+
+        &.active,
+        &:hover{
+            cursor: pointer;
+            background-color: $clr-primary;
+            color:$clr-white;
+            border-color:$clr-primary;
+        }
+    }
+}
+
+.btn--primary{
+    @extend .btn;
+    background-color: $clr-primary;
+    &:hover{
+        background-color: $clr-secondary;
+    }
+}
+
+.btn--secondary{
+    @extend .btn;
+    border:1px solid $clr-white;
+    background-color: $clr-secondary;
+    &:hover{
+        background-color: $clr-primary;
+    }
+}
+
+.btn--outline{
+    @extend .btn;
+    border:1px solid $clr-primary;
+    color:$clr-primary;
+    background-color: $clr-white;
+    &:hover{
+        color:$clr-white;
+        background-color: $clr-primary;
+    }
+}
+
+.btn--transparent{
+    background-color: transparent;
+    color:$clr-secondary;
+    font-size: rem(16);
+    line-height: 1.25;
+    padding-inline:0px;
+    min-width: 0px;
+    @include transition(all, 0.3s, ease);
+    &:hover{
+        cursor: pointer;
+        color:$clr-primary;
+    }
+}
+
+
+.btn--wrapper{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap:rem(16);
+}
+
+
+
+// .tab-btn{
+//     padding:em(10) em(20);
+//     border-radius: 3px;
+//     @include transition(all, 0.3s, ease);
+//     text-transform: capitalize;
+//     font-size: rem(14);
+//     line-height: 1;
+//     font-family: $ff-secondary;
+//     border:1px solid $clr-black;
+//     color:$clr-black;
+
+//     &.active,
+//     &:hover{
+//         cursor: pointer;
+//         background-color: $clr-primary;
+//         color:$clr-white;
+//         border-color:$clr-primary;
+//     }
+// }
+
+
+.services-btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:rem(12);
+    padding-block:em(18);
+    font-size: rem(14);
+    // line-height: 2.44;
+    font-family: $ff-primary;
+    text-transform: capitalize;
+    width: calc(100% / 5);
+    border:1px solid black;
+    @include transition(all, 0.35s, ease);
+    &:not(:last-child){
+    border-right:0px;
+    }
+    @include breakpoint-md{
+        padding-block:em(20);
+    }
+    &__container{
+        display: flex;
+        align-items: center;
+        justify-content: space-between
+    }
+
+    .active,
+    &:hover{
+        cursor: pointer;
+        background-color: $clr-secondary;
+        border-color:$clr-secondary;
+        span{
+            color:$clr-white;
+            svg path{
+                fill:$clr-white;
+            }
+        }
+    }
+
+    &-tab.active{
+        background-color: $clr-secondary;
+        border-color:$clr-secondary;
+        span{
+            color:$clr-white;
+            svg path{
+                fill:$clr-white;
+            }
+        }
+    }
+
+    &--mobile{
+        width: 100%;
+        @include radius(0px);
+        background-color: $clr-secondary;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap:rem(12);
+        padding-block:em(20);
+        @include transition(all, 0.35s, ease);
+        border:none;
+        span{
+            color:$clr-white;
+            font-size: rem(18);
+
+            svg path{
+                fill:$clr-white;
+            }
+        }
+        &:hover{
+            cursor: pointer;
+            background-color: $clr-primary;      
+        }
+    }
+}

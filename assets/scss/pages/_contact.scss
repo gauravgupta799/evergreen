@@ -1,0 +1,76 @@
+@use "../abstract/breakpoints" as *;
+@use "../abstract/colors" as *;
+@use "../abstract/fonts" as *;
+@use "../abstract/functions" as *;
+@use "../abstract/mixins" as *;
+
+.contact-list{
+    &__item{
+        padding-block:em(8);
+        display: flex;
+        align-items: center;
+        gap:rem(24);
+        @include breakpoint-md{
+            gap:rem(28);
+        }
+        @include breakpoint-lg{
+            gap:rem(32);
+        }
+        @include breakpoint-xl{
+            gap:rem(36);
+        }
+        @include breakpoint-xxl{
+            gap:rem(40);
+        }
+        @include breakpoint-xxxl{
+            gap:rem(44);
+        }
+
+        &--address{
+            gap:rem(26);
+        }
+    }
+    .divider{
+        width:min(98%,  32rem) !important;
+    }
+
+    .social__list{
+        display: flex;
+        align-items: center;
+        gap:rem(20);
+        font-family: $ff-primary;
+    }
+    .contact-link, .social-link{
+        font-size: rem(18);
+        line-height: 1.5;
+        font-family: $ff-primary;
+        text-decoration: underline;
+        text-decoration-color:$clr-primary;
+        @include transition(all, 0.3s, ease);
+        @include breakpoint-lg{
+            font-size: rem(20);
+        }
+        @include breakpoint-xl{
+            font-size: rem(22);
+        }
+        // @include breakpoint-xxl{
+        //     font-size: rem(24);
+        // }
+        &:hover{
+            cursor: pointer;
+            color:$clr-secondary;
+            text-decoration-color:$clr-secondary;
+        }
+    }
+}
+
+.locate-on-map{
+    font-size: rem(16);
+    line-height: 1.125;
+    color:$clr-secondary;
+    @include transition(all, 0.35s, ease);
+    &:hover{
+        color:$clr-primary;
+        letter-spacing:0.1px;
+    }
+}
